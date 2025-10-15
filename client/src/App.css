@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f7f8fc;
+  color: #222;
+}
+
+/* Header */
+.header {
+  background: #1248bb;
+  color: white;
+  padding: 16px 40px;
+  font-weight: 600;
+  text-align: left;
+}
+
+/* Card Layout */
+.cards {
+  display: flex;
+  gap: 20px;
+  padding: 20px 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Summary Section */
+.summary {
+  flex: 2;
+  background: #e5f0ff;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.summary h2 {
+  color: #1248bb;
+  margin-bottom: 10px;
+}
+
+/* Dispatch Section */
+.dispatch {
+  flex: 1;
+  background: #9ff3a5;
+  text-align: center;
+}
+
+/* Workforce Section */
+.workforce {
+  flex: 1;
+  background: #b8a9f2;
+  text-align: center;
+}
+
+.dispatch h1,
+.workforce h1 {
+  font-size: 60px;
+  margin: 0;
+}
+
+/* Trend Chart Section */
+.trend {
+  background: white;
+  border-radius: 12px;
+  padding: 20px 40px;
+  margin: 10px 40px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Bottom Section */
+.bottom {
+  display: flex;
+  gap: 20px;
+  padding: 20px 40px;
+}
+
+.meta {
+  flex: 2;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+.action {
+  flex: 1;
+  background: #f37f7f;
+  text-align: center;
+}
+
+/* Action Buttons */
+.action button {
+  width: 90%;
+  margin: 10px;
+  padding: 10px;
+  font-size: 16px;
+  background: #e7e6e6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.action button:hover {
+  background: #d0d0d0;
+}
+
+/* Footer */
+.footer {
+  text-align: right;
+  padding: 10px 40px;
+  font-size: 14px;
+  color: #1248bb;
+}
+
+/* Loading Text */
+.loading {
+  font-size: 22px;
+  text-align: center;
+  margin-top: 50px;
+}
